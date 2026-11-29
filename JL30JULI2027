@@ -10199,6 +10199,15 @@ START | BRI LIGA 1
 
 #EXTINF:-1 group-logo="https://i.imgur.com/oM2YSxv.jpeg",BOLA | BRI LIGA 1
 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/oM2YSxv.jpeg" group-title="BOLA | BRI LIGA 1",15:30 WIB Persita vs Persib
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel12.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/oM2YSxv.jpeg" group-title="BOLA | BRI LIGA 1",19:00 WIB Borneo vs Persik Kediri
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/oM2YSxv.jpeg" group-title="BOLA | BRI LIGA 1", BRI LIGA 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://livetv.rkda.my.id
@@ -12143,146 +12152,8 @@ https://bintangstreaming.my.id/connect/index.m3u8?channel=epl3&type=m3u8
 #EXTVLCOPT:http-referrer=https://www.soccertvhd.com/
 https://bintangstreaming.my.id/connect/index.m3u8?channel=epl3&type=m3u8
 
-[MULTI] [USA NETWORK]
 
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎0️⃣USA Network (3:00 Nottingham Forest vs Chelsea)
-http://kstv.us:8080/live/Ewee1234/21642695609/15905.m3u8
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎1️⃣USA Network (3:00 Nottingham Forest vs Chelsea)
-http://pulsetvpro.cc/live/hazel123/hazel123/353.m3u8
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎3️⃣USA Network tv14s.(3:00 Nottingham Forest vs Chelsea)
-http://tv14s.xyz:8080/BenA@443/443@6377/10252
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎4️⃣USA Network (3:00 Nottingham Forest vs Chelsea)
-http://moilist.ottolok.net/iptv/FX8YANKAXDBBEM/1101/index.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎5️⃣USA Network  (3:00 Nottingham Forest vs Chelsea)
-http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/354.m3u8
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎6️⃣USA Network (3:00 Nottingham Forest vs Chelsea)
-http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/353.m3u8
-
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎7️⃣USA Network (3:00 Nottingham Forest vs Chelsea)
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/595712.m3u8
-
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎8️⃣USA Network (3:00 Nottingham Forest vs Chelsea)
-http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/595712.m3u8
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎9️⃣USA Network (3:00 Nottingham Forest vs Chelsea)
-http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/205618.m3u8
-
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎1️⃣0️⃣USA Network trytv. (3:00 Nottingham Forest vs Chelsea)
-http://trytv.icu:8080/96066144/96066144/10252
-
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎1️⃣1️⃣USA Network (3:00 Nottingham Forest vs Chelsea)
-http://p1.cvtv.xyz/usa?token=live
-
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎1️⃣2️⃣USA Network (3:00 Nottingham Forest vs Chelsea)
-http://tkiptv.net:80/play/live.php?mac=00:1A:79:6d:5f:fe&stream=328966&extension=ts
-
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎1️⃣3️⃣USA Network (3:00 Nottingham Forest vs Chelsea)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf63/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjYzOjE3OTU3ODA4MTA1NDQ6Y2RubGl2ZXR2LnR2OmQxMTc2ZWE4NDdiZTY1YmEuMTkzYmMzMmY1NmJmNWIyMzc5YzE1MThjZDQ0ZDZiMmEzNzUxZjc5MGU3M2I0YjY0OWMzN2RkMTdlMjJiYmViMw
-
-[MULTI] [USA NETWORK]
-
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎1️⃣USA Network (22:00 Leeds United vs Coventry City)
-http://kstv.us:8080/live/Ewee1234/21642695609/15905.m3u8
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎2️⃣USA Network (22:00 Leeds United vs Coventry City)
-http://pulsetvpro.cc/live/hazel123/hazel123/353.m3u8
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎3️⃣USA Network tv14s.(22:00 Leeds United vs Coventry City)
-http://tv14s.xyz:8080/BenA@443/443@6377/10252
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎4️⃣USA Network (22:00 Leeds United vs Coventry City)
-http://moilist.ottolok.net/iptv/FX8YANKAXDBBEM/1101/index.m3u8
-
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎5️⃣USA Network  (22:00 Leeds United vs Coventry City)
-http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/354.m3u8
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎6️⃣USA Network (22:00 Leeds United vs Coventry City)
-http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/353.m3u8
-
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎7️⃣USA Network (22:00 Leeds United vs Coventry City)
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/595712.m3u8
-
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎8️⃣USA Network (22:00 Leeds United vs Coventry City)
-http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/595712.m3u8
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎9️⃣USA Network (22:00 Leeds United vs Coventry City)
-http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/205618.m3u8
-
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎1️⃣0️⃣USA Network trytv. (22:00 Leeds United vs Coventry City)
-http://trytv.icu:8080/96066144/96066144/10252
-
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎1️⃣1️⃣USA Network (22:00 Leeds United vs Coventry City)
-http://p1.cvtv.xyz/usa?token=live
-
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎1️⃣2️⃣USA Network (22:00 Leeds United vs Coventry City)
-http://tkiptv.net:80/play/live.php?mac=00:1A:79:6d:5f:fe&stream=328966&extension=ts
-
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎1️⃣3️⃣USA Network (22:00 Leeds United vs Coventry City)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf63/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjYzOjE3OTU3ODA4MTA1NDQ6Y2RubGl2ZXR2LnR2OmQxMTc2ZWE4NDdiZTY1YmEuMTkzYmMzMmY1NmJmNWIyMzc5YzE1MThjZDQ0ZDZiMmEzNzUxZjc5MGU3M2I0YjY0OWMzN2RkMTdlMjJiYmViMw
-
-[MULTI] [USA NETWORK]
-
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎1️⃣USA Network (22:00 Leeds United vs Coventry City)
-http://kstv.us:8080/live/Ewee1234/21642695609/15905.m3u8
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎2️⃣USA Network (22:00 Leeds United vs Coventry City)
-http://pulsetvpro.cc/live/hazel123/hazel123/353.m3u8
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎3️⃣USA Network tv14s.(22:00 Leeds United vs Coventry City)
-http://tv14s.xyz:8080/BenA@443/443@6377/10252
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎4️⃣USA Network (22:00 Leeds United vs Coventry City)
-http://moilist.ottolok.net/iptv/FX8YANKAXDBBEM/1101/index.m3u8
-
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎5️⃣USA Network  (22:00 Leeds United vs Coventry City)
-http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/354.m3u8
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎6️⃣USA Network (22:00 Leeds United vs Coventry City)
-http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/353.m3u8
-
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎7️⃣USA Network (22:00 Leeds United vs Coventry City)
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/595712.m3u8
-
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎8️⃣USA Network (22:00 Leeds United vs Coventry City)
-http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/595712.m3u8
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎9️⃣USA Network (22:00 Leeds United vs Coventry City)
-http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/205618.m3u8
-
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎1️⃣0️⃣USA Network trytv. (22:00 Leeds United vs Coventry City)
-http://trytv.icu:8080/96066144/96066144/10252
-
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎1️⃣1️⃣USA Network (22:00 Leeds United vs Coventry City)
-http://p1.cvtv.xyz/usa?token=live
-
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎1️⃣2️⃣USA Network (22:00 Leeds United vs Coventry City)
-http://tkiptv.net:80/play/live.php?mac=00:1A:79:6d:5f:fe&stream=328966&extension=ts
-
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎1️⃣3️⃣USA Network (22:00 Leeds United vs Coventry City)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf63/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjYzOjE3OTU3ODA4MTA1NDQ6Y2RubGl2ZXR2LnR2OmQxMTc2ZWE4NDdiZTY1YmEuMTkzYmMzMmY1NmJmNWIyMzc5YzE1MThjZDQ0ZDZiMmEzNzUxZjc5MGU3M2I0YjY0OWMzN2RkMTdlMjJiYmViMw
-
-=====
-# ===== 00:30 | Ipswich Town vs Aston Villa =====
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎1️⃣USA Network (00:30 Ipswich Town vs Aston Villa)
-http://kstv.us:8080/live/Ewee1234/21642695609/15905.m3u8
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎2️⃣USA Network (00:30 Ipswich Town vs Aston Villa)
-http://pulsetvpro.cc/live/hazel123/hazel123/353.m3u8
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎3️⃣USA Network tv14s. (00:30 Ipswich Town vs Aston Villa)
-http://tv14s.xyz:8080/BenA@443/443@6377/10252
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎4️⃣USA Network (00:30 Ipswich Town vs Aston Villa)
-http://moilist.ottolok.net/iptv/FX8YANKAXDBBEM/1101/index.m3u8
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎5️⃣USA Network (00:30 Ipswich Town vs Aston Villa)
-http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/354.m3u8
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎6️⃣USA Network (00:30 Ipswich Town vs Aston Villa)
-http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/353.m3u8
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎7️⃣USA Network (00:30 Ipswich Town vs Aston Villa)
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/595712.m3u8
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎8️⃣USA Network (00:30 Ipswich Town vs Aston Villa)
-http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/595712.m3u8
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎9️⃣USA Network (00:30 Ipswich Town vs Aston Villa)
-http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/205618.m3u8
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎1️⃣0️⃣USA Network trytv. (00:30 Ipswich Town vs Aston Villa)
-http://trytv.icu:8080/96066144/96066144/10252
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎1️⃣1️⃣USA Network (00:30 Ipswich Town vs Aston Villa)
-http://p1.cvtv.xyz/usa?token=live
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎1️⃣2️⃣USA Network (00:30 Ipswich Town vs Aston Villa)
-http://tkiptv.net:80/play/live.php?mac=00:1A:79:6d:5f:fe&stream=328966&extension=ts
-#EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎1️⃣3️⃣USA Network (00:30 Ipswich Town vs Aston Villa)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf63/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjYzOjE3OTU3ODA4MTA1NDQ6Y2RubGl2ZXR2LnR2OmQxMTc2ZWE4NDdiZTY1YmEuMTkzYmMzMmY1NmJmNWIyMzc5YzE1MThjZDQ0ZDZiMmEzNzUxZjc5MGU3M2I0YjY0OWMzN2RkMTdlMjJiYmViMw
 
 # ===== 19:00 | Everton vs Liverpool =====
 #EXTINF:-1 tvg-id="" group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/AhC2BEg.jpeg",💎1️⃣USA Network (19:00 Everton vs Liverpool)
@@ -12372,38 +12243,7 @@ http://tkiptv.net:80/play/live.php?mac=00:1A:79:6d:5f:fe&stream=328966&extension
 https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf63/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjYzOjE3OTU3ODA4MTA1NDQ6Y2RubGl2ZXR2LnR2OmQxMTc2ZWE4NDdiZTY1YmEuMTkzYmMzMmY1NmJmNWIyMzc5YzE1MThjZDQ0ZDZiMmEzNzUxZjc5MGU3M2I0YjY0OWMzN2RkMTdlMjJiYmViMw
 =====
 
-[MULTI] star sports select 1
-# ===== 03:00 | Nottingham Forest vs Chelsea =====
-#EXTINF:-1 tvg-id="StarSportsSelect1.in@HD" tvg-logo="https://i.imgur.com/Mh9tKPx.png" group-title="BOLA | LIGA INGGRIS",🔥 03:00 Nottingham Forest vs Chelsea ⭐Star Sports Select 1 FHD (👑TATAPLAY)
-http://mag.diamondtv.one:80/unur/rtdVDBNG2z/416134
-#EXTINF:-1 tvg-id="StarSportsSelect1.in@HD" tvg-logo="https://i.imgur.com/Mh9tKPx.png" group-title="BOLA | LIGA INGGRIS",🔥 03:00 Nottingham Forest vs Chelsea ⭐Star Sports Select 1 HD (👑SBW)
-https://sbsw.b-cdn.net/StarSportsHD1/720p1m/video.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="BOLA | LIGA INGGRIS",🔥 03:00 Nottingham Forest vs Chelsea StarSports Selet 1 (Airtel)
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:4F:CF:96&stream=373202&extension=ts&play_token=AT6eatSl46
-#EXTINF:-1 tvg-id="sportsstarsportsselect1fhd" tvg-name="SPORTS - STAR SPORTS SELECT 1 FHD" tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="BOLA | LIGA INGGRIS",🔥 03:00 Nottingham Forest vs Chelsea ⭐ STAR SPORTS SELECT 1 FHD✅
-http://ysift55.xyz:80/live/WJ74AC4SRKQQYR7/pahruAQRs8/1090639.ts
 
-# ===== 22:00 | Manchester United vs Brentford =====
-#EXTINF:-1 tvg-id="StarSportsSelect1.in@HD" tvg-logo="https://i.imgur.com/Mh9tKPx.png" group-title="BOLA | LIGA INGGRIS",🔥 22:00 Manchester United vs Brentford ⭐Star Sports Select 1 FHD (👑TATAPLAY)
-http://mag.diamondtv.one:80/unur/rtdVDBNG2z/416134
-#EXTINF:-1 tvg-id="StarSportsSelect1.in@HD" tvg-logo="https://i.imgur.com/Mh9tKPx.png" group-title="BOLA | LIGA INGGRIS",🔥 22:00 Manchester United vs Brentford ⭐Star Sports Select 1 HD (👑SBW)
-https://sbsw.b-cdn.net/StarSportsHD1/720p1m/video.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="BOLA | LIGA INGGRIS",🔥 22:00 Manchester United vs Brentford StarSports Selet 1 (Airtel)
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:4F:CF:96&stream=373202&extension=ts&play_token=AT6eatSl46
-#EXTINF:-1 tvg-id="sportsstarsportsselect1fhd" tvg-name="SPORTS - STAR SPORTS SELECT 1 FHD" tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="BOLA | LIGA INGGRIS",🔥 22:00 Manchester United vs Brentford ⭐ STAR SPORTS SELECT 1 FHD✅
-http://ysift55.xyz:80/live/WJ74AC4SRKQQYR7/pahruAQRs8/1090639.ts
-
-# ===== 00:30 | Ipswich Town vs Aston Villa =====
-#EXTINF:-1 tvg-id="StarSportsSelect1.in@HD" tvg-logo="https://i.imgur.com/Mh9tKPx.png" group-title="BOLA | LIGA INGGRIS",🔥 00:30 Ipswich Town vs Aston Villa ⭐Star Sports Select 1 FHD (👑TATAPLAY)
-http://mag.diamondtv.one:80/unur/rtdVDBNG2z/416134
-#EXTINF:-1 tvg-id="StarSportsSelect1.in@HD" tvg-logo="https://i.imgur.com/Mh9tKPx.png" group-title="BOLA | LIGA INGGRIS",🔥 00:30 Ipswich Town vs Aston Villa ⭐Star Sports Select 1 HD (👑SBW)
-https://sbsw.b-cdn.net/StarSportsHD1/720p1m/video.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="BOLA | LIGA INGGRIS",🔥 00:30 Ipswich Town vs Aston Villa StarSports Selet 1 (Airtel)
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:4F:CF:96&stream=373202&extension=ts&play_token=AT6eatSl46
-#EXTINF:-1 tvg-id="sportsstarsportsselect1fhd" tvg-name="SPORTS - STAR SPORTS SELECT 1 FHD" tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="BOLA | LIGA INGGRIS",🔥 00:30 Ipswich Town vs Aston Villa ⭐ STAR SPORTS SELECT 1 FHD✅
-http://ysift55.xyz:80/live/WJ74AC4SRKQQYR7/pahruAQRs8/1090639.ts
-
-# ===== 19:00 | Everton vs Liverpool =====
 #EXTINF:-1 tvg-id="StarSportsSelect1.in@HD" tvg-logo="https://i.imgur.com/Mh9tKPx.png" group-title="BOLA | LIGA INGGRIS",🔥 19:00 Everton vs Liverpool ⭐Star Sports Select 1 FHD (👑TATAPLAY)
 http://mag.diamondtv.one:80/unur/rtdVDBNG2z/416134
 #EXTINF:-1 tvg-id="StarSportsSelect1.in@HD" tvg-logo="https://i.imgur.com/Mh9tKPx.png" group-title="BOLA | LIGA INGGRIS",🔥 19:00 Everton vs Liverpool ⭐Star Sports Select 1 HD (👑SBW)
@@ -12423,6 +12263,12 @@ http://nexusconnects.org:80/play/live.php?mac=00:1A:79:4F:CF:96&stream=373202&ex
 #EXTINF:-1 tvg-id="sportsstarsportsselect1fhd" tvg-name="SPORTS - STAR SPORTS SELECT 1 FHD" tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="BOLA | LIGA INGGRIS",🔥 21:05 Sunderland vs Tottenham Hotspur ⭐ STAR SPORTS SELECT 1 FHD✅
 http://ysift55.xyz:80/live/WJ74AC4SRKQQYR7/pahruAQRs8/1090639.ts
 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="BOLA | LIGA INGGRIS",🔥 21:05 Sunderland vs Tottenham Hotspur SKY SPORT 9 HD
+https://raw.githubusercontent.com/ali-fajar/Hub-Sports/refs/heads/main/Skynz9.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="BOLA | LIGA INGGRIS",🔥 21:05 Sunderland vs Tottenham Hotspur⭐ BEIN SPORTS 1 (BRN)
+http://mag.tiger-ott.net:80/play/live.php?mac=00:1A:79:c0:0b:3f&stream=242268&extension=ts&play_token=x3fNaqm4Ri
+
 # ===== 23:30 | Arsenal vs Manchester City =====
 #EXTINF:-1 tvg-id="StarSportsSelect1.in@HD" tvg-logo="https://i.imgur.com/Mh9tKPx.png" group-title="BOLA | LIGA INGGRIS",🔥 23:30 Arsenal vs Manchester City ⭐Star Sports Select 1 FHD (👑TATAPLAY)
 http://mag.diamondtv.one:80/unur/rtdVDBNG2z/416134
@@ -12434,21 +12280,6 @@ http://nexusconnects.org:80/play/live.php?mac=00:1A:79:4F:CF:96&stream=373202&ex
 http://ysift55.xyz:80/live/WJ74AC4SRKQQYR7/pahruAQRs8/1090639.ts
 
 
-[MULTI] premier league de
-# ===== 03:00 | Nottingham Forest vs Chelsea =====
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="BOLA | LIGA INGGRIS",🔥03:00 Nottingham Forest vs Chelsea (PREMIER LEAGUE DE)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=qd2MUJx2uKe8vQ1n81yoEA&e=2088940274&scheme=https
-
-# ===== 22:00 | Manchester United vs Brentford =====
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="BOLA | LIGA INGGRIS",🔥22:00 Manchester United vs Brentford (PREMIER LEAGUE DE)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=qd2MUJx2uKe8vQ1n81yoEA&e=2088940274&scheme=https
-
-# ===== 00:30 | Ipswich Town vs Aston Villa =====
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="BOLA | LIGA INGGRIS",🔥00:30 Ipswich Town vs Aston Villa (PREMIER LEAGUE DE)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=qd2MUJx2uKe8vQ1n81yoEA&e=2088940274&scheme=https
 
 # ===== 19:00 | Everton vs Liverpool =====
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="BOLA | LIGA INGGRIS",🔥19:00 Everton vs Liverpool (PREMIER LEAGUE DE)
@@ -12465,31 +12296,7 @@ https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=qd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=qd2MUJx2uKe8vQ1n81yoEA&e=2088940274&scheme=https
 ==
-#EXTM3U
 
-# ===== 03:00 | Nottingham Forest vs Chelsea =====
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="BOLA | LIGA INGGRIS",🔥03:00 Nottingham Forest vs Chelsea (PREMIER LEAGUE)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
-
-# ===== 22:00 | Manchester United vs Brentford =====
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="BOLA | LIGA INGGRIS",🔥22:00 Manchester United vs Brentford (PREMIER LEAGUE)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
-
-# ===== 00:30 | Ipswich Town vs Aston Villa =====
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="BOLA | LIGA INGGRIS",🔥00:30 Ipswich Town vs Aston Villa (PREMIER LEAGUE)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
 
 # ===== 19:00 | Everton vs Liverpool =====
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="BOLA | LIGA INGGRIS",🔥19:00 Everton vs Liverpool (PREMIER LEAGUE)
@@ -12536,15 +12343,6 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/
 [MULTI]
 Nova Sports Premier League
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="BOLA | LIGA INGGRIS",🔥3:00 Nottingham Forest vs Chelsea (NPL)
-https://raw.githubusercontent.com/ali-fajar/Hub-Sports/refs/heads/main/NovaPL.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="BOLA | LIGA INGGRIS",🔥22:00 Manchester United vs Brentford (NPL)
-https://raw.githubusercontent.com/ali-fajar/Hub-Sports/refs/heads/main/NovaPL.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="BOLA | LIGA INGGRIS",🔥0:30 Ipswich Town vs Aston Villa (NPL)
-https://raw.githubusercontent.com/ali-fajar/Hub-Sports/refs/heads/main/NovaPL.m3u8
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="BOLA | LIGA INGGRIS",🔥19:00 Everton vs Liverpool (NPL)
 https://raw.githubusercontent.com/ali-fajar/Hub-Sports/refs/heads/main/NovaPL.m3u8
 
@@ -12552,22 +12350,10 @@ https://raw.githubusercontent.com/ali-fajar/Hub-Sports/refs/heads/main/NovaPL.m3
 https://raw.githubusercontent.com/ali-fajar/Hub-Sports/refs/heads/main/NovaPL.m3u8
 
 [MULTI]
-#EXTINF:-1tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="BOLA | LIGA INGGRIS",🔥22:00 Leeds United vs Coventry City (MONOMAX 29)
-#EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
-https://udn-streamer1.cdn.3bbtv.com:8443/3bb/live/29/29.mpd
-
 #EXTINF:-1tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="BOLA | LIGA INGGRIS",🔥21:05 Sunderland vs Tottenham Hotspur(MONOMAX 29)
 #EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
 https://udn-streamer1.cdn.3bbtv.com:8443/3bb/live/29/29.mpd
 
-#EXTINF:-1 tvg-id="StarSportsSelect2.in@HD" tvg-logo="https://i.imgur.com/FtRT73R.png" group-title="BOLA | LIGA INGGRIS",22:00 Leeds United vs Coventry City⭐⭐Star Sports Select 2 FHD  (👑TATAPLAY)
-http://mag.diamondtv.one:80/unur/rtdVDBNG2z/4161
-#EXTINF:-1 gtvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="BOLA | LIGA INGGRIS",22:00 Leeds United vs Coventry City⭐⭐ STAR SPORTS SELECT 2 HD✅ (👑AIRTEL 1)
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SS-StarSS_2.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="BOLA | LIGA INGGRIS",22:00 Leeds United vs Coventry City⭐StarSports Selet 2(Airtel)
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:4F:CF:96&stream=373201&extension=ts&play_token=J4GC1hp8Ut
-#EXTINF:-1 tvg-id="sportsstarsportsselect2hd" tvg-name="SPORTS - STAR SPORTS SELECT 2 HD"  tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="BOLA | LIGA INGGRIS",22:00 Leeds United vs Coventry City⭐⭐ STAR SPORTS SELECT 2 HD✅
-http://ysift55.xyz:80/live/WJ74AC4SRKQQYR7/pahruAQRs8/1090640.ts
 
 #EXTINF:-1 tvg-id="StarSportsSelect2.in@HD" tvg-logo="https://i.imgur.com/FtRT73R.png" group-title="BOLA | LIGA INGGRIS",21:05 Brighton & Hove Albion vs Newcastle United⭐⭐Star Sports Select 2 FHD  (👑TATAPLAY)
 http://mag.diamondtv.one:80/unur/rtdVDBNG2z/4161
@@ -12577,10 +12363,23 @@ https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/h
 http://nexusconnects.org:80/play/live.php?mac=00:1A:79:4F:CF:96&stream=373201&extension=ts&play_token=J4GC1hp8Ut
 #EXTINF:-1 tvg-id="sportsstarsportsselect2hd" tvg-name="SPORTS - STAR SPORTS SELECT 2 HD"  tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="BOLA | LIGA INGGRIS",21:05 Brighton & Hove Albion vs Newcastle United⭐⭐ STAR SPORTS SELECT 2 HD✅
 http://ysift55.xyz:80/live/WJ74AC4SRKQQYR7/pahruAQRs8/1090640.ts
+#EXTINF:-1 group-title="LIVE | LIGA INGGRIS" tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="BOLA | LIGA INGGRIS",21:05 Brighton & Hove Albion vs Newcastle United⭐⭐ STAR SPORTS SELECT 2
+https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SS-StarSS_2.m3u8
 
 #EXTINF:-1 tvg-id="400477" tvg-name="UK: TNT Sports 1 HD" tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="BOLA | LIGA INGGRIS",19:00 Everton vs Liverpool🔥TNT Sports 1 HD
 #http://mag.tivi-one-iptv.net/play/live.php?mac=00:1A:79:F5:CC:FD&stream=1174236&extension=m3u8
 https://raw.githubusercontent.com/ali-fajar/Hub-Sports/refs/heads/main/Tnt1.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="BOLA | LIGA INGGRIS",21:05 Crystal Palace vs Hull City⭐BEIN SPORTS 4 (BRN)
+http://mag.tiger-ott.net:80/play/live.php?mac=00:1A:79:c0:0b:3f&stream=985130&extension=ts&play_token=oFFcF0hSHZ
+#EXTINF:-1 gvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="BOLA | LIGA INGGRIS",21:05 Crystal Palace vs Hull City⭐SKY SPORT SELECT HD
+https://raw.githubusercontent.com/ali-fajar/Hub-Sports/refs/heads/main/Skyselect.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="BOLA | LIGA INGGRIS",21:05 Fulham vs AFC Bournemouth ⭐BEIN SPORTS 6 (BRN)
+http://mag.tiger-ott.net:80/play/live.php?mac=00:1A:79:c0:0b:3f&stream=985132&extension=ts&play_token=gADjKCMGWq
+#EXTINF:-1 vg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="BOLA | LIGA INGGRIS",21:05 Fulham vs AFC Bournemouth ⭐SKY SPORT 7 HD
+https://raw.githubusercontent.com/ali-fajar/Hub-Sports/refs/heads/main/Skynz7.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="BOLA | LIGA INGGRIS",🔥FUBO SPORT NETWORK🔥
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
