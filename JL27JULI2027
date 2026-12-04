@@ -4039,6 +4039,7 @@ https://vod2.abn.co.kr/IPHONE/abn.m3u8
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 https://dsgtq5sngxkde.cloudfront.net/arirang/index.m3u8
 
+
 ====== FILM
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Suy99cF.jpeg" group-title="FILM",╰┈➤AXN (⚡MG24)(SUB INDO)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
@@ -9166,66 +9167,14 @@ Z BIOSKOP COVER https://i.imgur.com/UmbvKYp.jpeg
 
 
 ==========================================KOREAN NON SUB | 23/1/2025 =========================================================
-#EXTINF:-1 group-logo="https://i.imgur.com/e8w10pk.jpeg",DUNIA | KOREA NON SUB
+#EXTINF:-1 group-logo="https://i.imgur.com/e8w10pk.jpeg",DUNIA | KOREA 
 ======================
 ======================
 
-#EXTINF:-1 tvg-id="SBS" tvg-logo="https://i.imgur.com/e8w10pk.jpeg" group-title="DUNIA | KOREA NON SUB",SBS
-http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
- 
-#EXTINF:-1 tvg-id="MBC" tvg-logo="https://i.imgur.com/e8w10pk.jpeg" group-title="DUNIA | KOREA NON SUB",MBC
-http://211.33.246.4:32954/cj_live/myStream.sdp/playlist.m3u8
-
-
-#EXTINF:-1 tvg-id="tvN.HD.my" tvg-name="" tvg-logo="https://i.imgur.com/e8w10pk.jpeg" group-title="DUNIA | KOREA NON SUB",tvN 🇰🇷
-https://d2hbbjdi2lggii.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-sbr4a75paq6du-ssai-prd/080e7b54_ab07_49c8_b8e3_8811cf63fde2/hls/playlist.m3u8
-
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ea468ed546bd4f94b9fd8355d5656997:a3b8756a947905cb44c997b656ffb012
-#EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
-#EXTINF:-1 tvg-id="ArirangTV.id" tvg-name="Arirang TV" tvg-logo="https://i.imgur.com/e8w10pk.jpeg" group-title="DUNIA | KOREA NON SUB",ARIRANG
-https://atemeshield1-voe.sysln.id/live/eds/ArirangHD/mediampd/ArirangHD.mpd
-https://atemecdnbalancer-voe.sysln.id/live/eds/ArirangHD/mediampd/ArirangHD.mpd
-https://cdnjkt913.transvision.co.id:1000/live/master/4/4028c6856fd0d66d01703417ea3a0901/manifest.mpd
-https://cdn10jtedge.indihometv.com/atm/DASH/ARIRANG/manifest.mpd
-https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist.m3u8
-http://202.80.222.20/cdn/iptv/Tvod/001/channel2000034/1024.m3u8
-
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4dbd7f200e1f43c1a5a7b0bb4d753527:7fa839050222d118f97ba1f770f7d188
-#EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
-#EXTINF:-1 tvg-id="KBSWorld.kr" tvg-name="KBS World (HD)" tvg-logo="https://i.imgur.com/e8w10pk.jpeg" group-title="DUNIA | KOREA NON SUB",KBS WORLD
-https://atemecdnbalancer-voe.sysln.id/live/eds/KBSWorldHD/mediampd/KBSWorldHD.mpd
-http://125.227.210.55:17478/VideoInput/play.ts
-
-#EXTINF:-1 group-title="DUNIA | KOREA NON SUB" tvg-logo="https://i.imgur.com/e8w10pk.jpeg", ABN TV
-#EXTVLCOPT:http-origin=https://tv.garden
-#EXTVLCOPT:http-referrer=https://tv.garden/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-https://vod2.abn.co.kr/IPHONE/abn.m3u8
-
-#EXTINF:-1 group-title="DUNIA | KOREA NON SUB" tvg-logo="https://i.imgur.com/e8w10pk.jpeg", Arirang Radio
-#EXTVLCOPT:http-origin=https://tv.garden
-#EXTVLCOPT:http-referrer=https://tv.garden/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-https://amdlive-ch02-ctnd-com.akamaized.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
-
-#EXTINF:-1 group-title="DUNIA | KOREA NON SUB" tvg-logo="https://i.imgur.com/e8w10pk.jpeg", Arirang TV
-#EXTVLCOPT:http-origin=https://tv.garden
-#EXTVLCOPT:http-referrer=https://tv.garden/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
-
-#EXTINF:-1 group-title="DUNIA | KOREA NON SUB" tvg-logo="https://i.imgur.com/e8w10pk.jpeg", Arirang TV UN
-#EXTVLCOPT:http-origin=https://tv.garden
-#EXTVLCOPT:http-referrer=https://tv.garden/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
 
 
 
-#EXTINF:-1 tvg-id="SBS" tvg-logo="https://i.imgur.com/e8w10pk.jpeg" group-title="DUNIA | KOREA NON SUB",SBS
-http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
+
 
 
 
@@ -9240,8 +9189,7 @@ http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
 
 
 =================================================================================================================================
-#EXTINF:-1 tvg-id="auto.nhk.world.premium" tvg-logo="https://i.imgur.com/livnmIp.jpeg" group-title="DUNIA | JEPANG NON SUB",NHK World Premium (🆕✅)
-https://d2xz2v5wuvgur6.cloudfront.net/out/v1/85b02e02587747058c1940af6aa3d0fa/index.mpd|license_type=org.w3.clearkey&license_key=2f699274d40f479d89804912c134830d:352d8c910649b4d332047cf2833bb43f&User-Agent=referrer=https://www.visionplus.id/
+
 #EXTINF:-1 tvg-id="auto.nhk.world.japan" tvg-logo="https://i.imgur.com/livnmIp.jpeg" group-title="DUNIA | JEPANG NON SUB",NHK WORLD JAPAN (🆕✅)
 https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
 #EXTVLCOPT:http-referrer=http://japan.cgntv.net/HD_player_jp.html
@@ -9249,12 +9197,6 @@ https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
 https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP.m3u8
 #EXTINF:-1 tvg-id="GSTV.jp@SD" tvg-logo="https://i.imgur.com/livnmIp.jpeg" group-title="DUNIA | JEPANG NON SUB",GSTV (720p) (🆕✅)
 https://japaneast.av.mk.io/mediakindcdn-mediakind/ca01a143-f823-4432-b670-c22ff9643ce4/index.qfm/manifest(format=m3u8-cmaf)
-#EXTINF:-1 tvg-id="JOAXDTV.jp@SD" tvg-logo="https://i.imgur.com/livnmIp.jpeg" group-title="DUNIA | JEPANG NON SUB",JOAX-DTV (🆕✅)
-https://ntv5.mov3.co/hls/ntv.m3u8
-#EXTINF:-1 tvg-id="JOCXDTV.jp@SD" tvg-logo="https://i.imgur.com/livnmIp.jpeg" group-title="DUNIA | JEPANG NON SUB",JOCX-DTV (🆕✅)
-https://fujitv4.mov3.co/hls/fujitv.m3u8
-#EXTINF:-1 tvg-id="JOEXDTV.jp@SD" tvg-logo="https://i.imgur.com/livnmIp.jpeg" group-title="DUNIA | JEPANG NON SUB",JOEX-DTV (540p) (🆕✅)
-https://tvasahi.mov3.co/hls/tvasahi.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="MNBWorld.mn@SD" tvg-logo="https://i.imgur.com/livnmIp.jpeg" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="DUNIA | JEPANG NON SUB",MNB World (1080p) (🆕✅)
 https://cdn4.skygo.mn/live/disk1/MNB_World/DASH-FTA/MNB_World.mpd
@@ -9274,6 +9216,38 @@ https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1da
 KOREA
 ===========
 #EXTINF:-1 group-logo="https://i.imgur.com/PN7Se0B.jpeg",DUNIA | KOREA
+
+
+#EXTINF:-1 tvg-id="SBS" tvg-logo="https://i.imgur.com/e8w10pk.jpeg" group-title="DUNIA | KOREA",╰┈➤ SBS (⚡MG24)(NO SUB)
+http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
+ 
+#EXTINF:-1 tvg-id="tvN.HD.my" tvg-name="" tvg-logo="https://i.imgur.com/e8w10pk.jpeg" group-title="DUNIA | KOREA ",╰┈➤ tvN 🇰🇷
+https://d2hbbjdi2lggii.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-sbr4a75paq6du-ssai-prd/080e7b54_ab07_49c8_b8e3_8811cf63fde2/hls/playlist.m3u8
+
+#EXTINF:-1 group-title="DUNIA | KOREA" tvg-logo="https://i.imgur.com/e8w10pk.jpeg",╰┈➤ ABN TV (⚡MG24)(NO SUB)
+#EXTVLCOPT:http-origin=https://tv.garden
+#EXTVLCOPT:http-referrer=https://tv.garden/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+https://vod2.abn.co.kr/IPHONE/abn.m3u8
+
+#EXTINF:-1 group-title="DUNIA | KOREA" tvg-logo="https://i.imgur.com/e8w10pk.jpeg",╰┈➤ Arirang Radio (⚡MG24)(NO SUB)
+#EXTVLCOPT:http-origin=https://tv.garden
+#EXTVLCOPT:http-referrer=https://tv.garden/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+https://amdlive-ch02-ctnd-com.akamaized.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
+
+#EXTINF:-1 group-title="DUNIA | KOREA" tvg-logo="https://i.imgur.com/e8w10pk.jpeg",╰┈➤ Arirang TV (⚡MG24)(NO SUB)
+#EXTVLCOPT:http-origin=https://tv.garden
+#EXTVLCOPT:http-referrer=https://tv.garden/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+
+#EXTINF:-1 group-title="DUNIA | KOREA" tvg-logo="https://i.imgur.com/e8w10pk.jpeg",╰┈➤ Arirang TV UN (⚡MG24)(NO SUB)
+#EXTVLCOPT:http-origin=https://tv.garden
+#EXTVLCOPT:http-referrer=https://tv.garden/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
+
 
 ==
 
@@ -10261,24 +10235,23 @@ START | BRI LIGA 1
 
 #EXTINF:-1 group-logo="https://i.imgur.com/oM2YSxv.jpeg",BOLA | BRI LIGA 1
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/oM2YSxv.jpeg" group-title="BOLA | BRI LIGA 1",15:30 WIB Persita vs Persib
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel12.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/oM2YSxv.jpeg" group-title="BOLA | BRI LIGA 1",19:00 WIB Borneo vs Persik Kediri
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/oM2YSxv.jpeg" group-title="BOLA | BRI LIGA 1", BRI LIGA 1
+#EXTINF:-1 tvg-logo="https://i.imgur.com/oM2YSxv.jpeg" group-title="BOLA | BRI LIGA 1",🛑LIVE 🎥1️⃣
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://livetv.rkda.my.id
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #https://bintangstreaming.my.id/connect/index.m3u8?channel=live3&type=m3u8
 https://bintangstreaming.my.id/connect/index.m3u8?channel=bri2&type=m3u8
 
-#EXTINF:-1 tvg-id="indosiar.id" tvg-name="indosiar.id" tvg-logo="https://i.imgur.com/oM2YSxv.jpeg" group-title="BOLA | BRI LIGA 1" , Indosiar
-https://delivery.skuyytv.xyz/stream/id_indosiar/playlist.m3u8?token=jyfds&v=20200807
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/oM2YSxv.jpeg" group-title="BOLA | BRI LIGA 1",🛑LIVE 🎥2️⃣
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#https://bintangstreaming.my.id/connect/index.m3u8?channel=live4&type=m3u8
+https://bintangstreaming.my.id/connect/index.m3u8?channel=bri1&type=m3u8
+
 
 
 
@@ -12455,7 +12428,7 @@ https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/h
 http://nexusconnects.org:80/play/live.php?mac=00:1A:79:4F:CF:96&stream=373201&extension=ts&play_token=J4GC1hp8Ut
 #EXTINF:-1 tvg-id="sportsstarsportsselect2hd" tvg-name="SPORTS - STAR SPORTS SELECT 2 HD"  tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="BOLA | LIGA INGGRIS",3:15 Brentford vs Arsenal⭐⭐ STAR SPORTS SELECT 2 HD✅
 http://ysift55.xyz:80/live/WJ74AC4SRKQQYR7/pahruAQRs8/1090640.ts
-#EXTINF:-1 group-title="LIVE | LIGA INGGRIS" tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="BOLA | LIGA INGGRIS",3:15 Brentford vs Arsenal⭐⭐ STAR SPORTS SELECT 2
+#EXTINF:-1 group-title="BOLA | LIGA INGGRIS" tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="BOLA | LIGA INGGRIS",3:15 Brentford vs Arsenal⭐⭐ STAR SPORTS SELECT 2
 https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SS-StarSS_2.m3u8
 
 #EXTINF:-1 tvg-id="400477" tvg-name="UK: TNT Sports 1 HD" tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="BOLA | LIGA INGGRIS",🔥TNT Sports 1 HD
@@ -13398,6 +13371,11 @@ VOD LOKAL-VOD LOKAL-VOD LOKAL-VOD LOKAL-VOD LOKAL-VOD LOKAL-VOD LOKAL-VOD LOKAL-
 
 #EXTINF:-1 group-logo="https://i.imgur.com/bcnnHvI.jpeg",VOD LOKAL
 
+#EXTINF:-1 tvg-logo="https://cdn.langit7.id/foto/1200/langit7/berita/2026/05/28/1/58369/sinopsis-children-of-heaven-indonesia-angkat-kisah-haru-tentang-keluarga-dan-pengorbanan-qjk.jpg" group-title="VOD LOKAL", CILDREN OF HEAVEN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDchildrenOfHeaven.m3u8
+
+
 #EXTINF:-1 tvg-logo="https://www.heavenofhorror.com/wp-content/uploads/2026/11/Never-Surrender-Review-Netflix-Movie.jpg" group-title="VOD LOKAL", NEVER SURRENDER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDneverSurrender.m3u8
@@ -13779,6 +13757,212 @@ VOD | VOD | VOD
 ======================================================================
 
 #EXTINF:-1 group-logo="https://imgur.com/a/sCLBcZw",VOD TRIAL
+
+#EXTINF:-1 tvg-logo="https://akm-img-a-in.tosshub.com/indiatoday/images/story/202610/vijay-devarakonda-161938936-16x9_0.jpeg" group-title="VOD TRIAL", RANABAALI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/Ranabaali.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-8h8sndW0-GRFBrzaBjUhk289UIqcv0cxeruBHjnQsQ&s=10" group-title="VOD TRIAL", DAAYRA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/Daayra.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnOarigR5-FxZqwK2429HZUOO5uEG696i-Yh6QUT3yzQ&s" group-title="VOD TRIAL", BEWARE BOIUNA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/BewareBoiuna.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPm5u19HgoffbuE54vcJ_C7CewSeoNxyT-LFPmgh3qfA&s=10" group-title="VOD TRIAL", A STORY OF DERRY
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/AstoryOfDerry.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/VJE5jMF0oFM/maxresdefault.jpg" group-title="VOD TRIAL", SCORPION
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/Scorpion.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQvdmTIi0rtjeyFl3_i5RQy9o9vUcgAZAZtk-Opgep3g&s" group-title="VOD TRIAL", FURIOUS ATTACK
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/FuriousAttack.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/GfeUkYDG2mM/maxresdefault.jpg" group-title="VOD TRIAL", KONG TAO
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/KongTao.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-Y0KObXAG5utqOT6SATUS6-kD2cJ6SPMtTNbxgBi61g&s" group-title="VOD TRIAL", APOCALYPSE Z - NEW WORLD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/ApocalypseZ-NewWorld.m3u8
+
+#EXTINF:-1 tvg-logo="https://pic9.iqiyipic.com/image/20261022/20/78/v_236947972_m_601_zh-CN_1080_608.jpg" group-title="VOD TRIAL", OUR BLUE YOUTH
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/OurBlueYouth.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/UjtACiYIqew/maxresdefault.jpg" group-title="VOD TRIAL", FINAL ORBIT
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/FinalOrbit.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/a5huUTEQ6fw/maxresdefault.jpg" group-title="VOD TRIAL", WORLD WAR BIGFOOT
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/WorldWarBigfoot.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/FKyTKAusl1I/maxresdefault.jpg" group-title="VOD TRIAL", THE MUMMY – BRIDE OF THE DEAD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/TheMummy-BrideOfTheDead.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8xxeLqiOw5byIzyzDGp56m1WoxZoQi3cAfVi65AAGPw&s=10" group-title="VOD TRIAL", THE AWAKENING
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/TheAwakening.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_JQD3A-VAg6bcS8xVVj3lnf2V5ZMg6c_fVAC3MSCi7-Nn6XiGmzfcFMr-&s=10" group-title="VOD TRIAL", SQUATCH
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/Squatch.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRi7XCGbSFMkZ-uOQk2vaqA14Qn_p5XwgTaBxXoLbDdg_NfYYYa" group-title="VOD TRIAL", JUNK
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/Junk.m3u8
+
+
+
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXlV9Xhxayz9uYjpRKaaQWJXUzTdxnwGIFamQ-Jo-Q6w&s=10" group-title="VOD TRIAL", WRITTEN IN BLOOD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/WrittenInBlood.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/egsIbRZfU4c/maxresdefault.jpg" group-title="VOD TRIAL", AIR SHIFT
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/AirShift.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/aVimf8MNhh0/maxresdefault.jpg" group-title="VOD TRIAL", SURVIVING HURICANE OTIS
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/SurvivingHurricaneOtis.m3u8
+
+
+===================================
+
+
+#EXTINF:-1 tvg-logo="https://pic7.iqiyipic.com/image/20261008/67/60/v_224759963_m_601_zh-CN_m1_720_405.jpg" group-title="VOD TRIAL", HOT BLOODED TRIBE
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/HotBloodedTribe.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/2H3K4yarOW4/maxresdefault.jpg" group-title="VOD TRIAL", THAI FIGHTERS
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/ThaiFighters.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/Hf5zmp6wqB8/maxresdefault.jpg" group-title="VOD TRIAL", POPEYE 4 - RESURRECTION
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/Popeye4-Resurrection.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/fJtI0dh3Y7I/maxresdefault.jpg" group-title="VOD TRIAL", THE MUMMY - RECKONING
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/TheMummyReckoning.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/ylXmrHOS55g/mqdefault.jpg" group-title="VOD TRIAL", STAR ONE
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/StarOne.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtnaUPJXlDt1HLuh-DwQAB8Id8LipckUDVvLYqBNlh0g&s=10" group-title="VOD TRIAL", THE DJINNS CURSE 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/TheDjinnsCurse2.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/aK78Zftjpjk/mqdefault.jpg" group-title="VOD TRIAL", HUNTING PARTY
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/HuntingParty.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://canvas-lb.tubitv.com/opts/uuEpBsrZg-FK1A==/b61b2ccd-c2b9-498a-8b00-004c3c14a15f/CPwDEJ0COgUxLjEuOQ==" group-title="VOD TRIAL", MEGA LIGHTNING 3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/MegaLightning3.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZDk1YTk2YzAtOGU2MC00NTcyLThiNGQtODc5OTkxYWE3NTY0XkEyXkFqcGc@._V1_.jpg" group-title="VOD TRIAL", RED DAYS 2 - CECILIA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/RedDays2-Cecilia.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/HHpcUzGrwYs/maxresdefault.jpg" group-title="VOD TRIAL", DEVOUR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/Devour.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/lpCusnWQByg/maxresdefault.jpg" group-title="VOD TRIAL", SPIDERNADO
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/Spidernado.m3u8
+
+
+
+=====================
+
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/en-gnmXWYVg/maxresdefault.jpg" group-title="VOD TRIAL", RISE OF THE FOOTSOLDIER - RETRIBUTION
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/RiseOfTheFootsoldier-Retribution.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/XnP8lnSTDC4/maxresdefault.jpg" group-title="VOD TRIAL", SURRENDER TO IT
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/SurrenderToIt.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/H1fxJg_8Mo4/hq720.jpg" group-title="VOD TRIAL", STREAM OF TERROR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/StreamOfTerror.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsSClCXVlRU8TIhAkhw4uySica0BbatviF1bYG7mUHLw&s=10" group-title="VOD TRIAL", REFUSE TO YIELD THE REALM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/RefuseToYieldTheRealm.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://i0.wp.com/movizark.com/wp-content/uploads/2026/10/e57a44fe644949ab34b100e4ecc0602d0e800eedad076d167759e35dd08f752b.jpg?resize=1500%2C768&ssl=1" group-title="VOD TRIAL", THE INCOMER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/TheIncomer.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/TyfEgqSuxgU/maxresdefault.jpg" group-title="VOD TRIAL", THE FURIOUS
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
