@@ -12817,6 +12817,26 @@ LEGUE 1
 ===========
 #EXTINF:-1 group-logo="https://i.imgur.com/eG4YKPi.jpeg",BOLA | LIGUE 1
 
+#EXTINF:-1 group-title="BOLA | LIGUE 1" tvg-logo="https://i.imgur.com/eG4YKPi.jpeg",🔴 [S1] Ligue 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/UizeCjA87kZFONU_HxMCXgUnSxYnF2podHVTyIaR-msmxWjV8ONM7Y0EdKZh.m3u8
+#EXTINF:-1 group-title="BOLA | LIGUE 1" tvg-logo="https://i.imgur.com/eG4YKPi.jpeg",🔴 [S2] Ligue 1
+#EXTVLCOPT:http-referrer=https://new-player.greenvora.net
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36", "Referer": "https://new-player.greenvora.net"}
+https://enewl.greenvora.net/BEIN-SPORT-USA-BU/index.jpg?fastoken=784fd036-0599-4081-b39a-4d562abadea2
+
+#EXTINF:-1 group-title="BOLA | LIGUE 1" tvg-logo="https://i.imgur.com/eG4YKPi.jpeg",🔴 [S1] Ligue 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"}
+https://stream-cdn-box.xr3ed-edge.workers.dev/live/UizeCjA87kZFONU_HxMCXgUnSxYnF2podHVTyIaR-msmxWjV8ONM7Y0EdKZh.m3u8
+#EXTINF:-1 group-title="BOLA | LIGUE 1" tvg-logo="https://i.imgur.com/eG4YKPi.jpeg",🔴 [S2] Ligue 1
+#EXTVLCOPT:http-referrer=https://new-player.greenvora.net
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36", "Referer": "https://new-player.greenvora.net"}
+https://enewl.greenvora.net/BEIN-SPORT-USA-BU/index.jpg?fastoken=784fd036-0599-4081-b39a-4d562abadea2
+
 #EXTINF:-1 group-title="BOLA | LIGUE 1" tvg-logo="https://i.imgur.com/eG4YKPi.jpeg",BEIN SPORTS 1 (BRN)
 http://mag.tiger-ott.net:80/play/live.php?mac=00:1A:79:c0:0b:3f&stream=242268&extension=ts&play_token=x3fNaqm4Ri
 
