@@ -4164,6 +4164,20 @@ https://raw.githubusercontent.com/ali-fajar/Hub-Sports/refs/heads/main/HBO.m3u8
 https://raw.githubusercontent.com/ali-fajar/Hub-Sports/refs/heads/main/Hbohits.m3u8
 
 =============
+#EXTINF:0 tvg-logo="https://i.imgur.com/dhbuIcw.jpeg" group-title="HBO;FILM",👩‍🚀 HBO ID (AST)
+https://raw.githubusercontent.com/B-inal-123/arabasta-s/main/HboID.m3u8
+
+#EXTINF:0 tvg-logo="https://i.imgur.com/kkMv5vL.jpeg" group-title="HBO;FILM",👩‍🚀 HBO Family ID (AST)
+https://raw.githubusercontent.com/B-inal-123/arabasta-s/main/HbofamilyID.m3u8
+
+#EXTINF:0 tvg-logo="https://i.imgur.com/SL2eG04.jpeg" group-title="HBO;FILM",👩‍🚀 HBO Hits ID (AST)
+https://raw.githubusercontent.com/B-inal-123/arabasta-s/main/HbohitsID.m3u8
+
+#EXTINF:0 tvg-logo="https://i.imgur.com/X4vptVQ.jpeg" group-title="HBO;FILM",👩‍🚀 HBO Signature ID (AST)
+https://raw.githubusercontent.com/B-inal-123/arabasta-s/main/HbosignatureID.m3u8
+
+#EXTINF:0 tvg-logo="https://i.imgur.com/nMGp9FR.jpeg" group-title="HBO;FILM",👩‍🚀 Cinemax ID (AST)
+https://raw.githubusercontent.com/B-inal-123/arabasta-s/main/HbocinemaxID.m3u8
 
 HBO
 #EXTINF:-1 tvg-id="" tvg-name="IDS: HBO" tvg-logo="https://i.imgur.com/P02lpW5.jpeg" group-title="HBO;FILM",🥤 HBO (🦇🦇)
@@ -13417,6 +13431,40 @@ BOLA | UEFA CHAMPIONS LEAGUE LEAGUE
 #EXTINF:-1 group-logo="https://i.imgur.com/2jYyFR2.jpeg",BOLA | UEFA CHAMPIONS LEAGUE 
 
 ================================================
+
+#EXTINF:-1 tvg-id="digisport 1" group-title="BOLA | UEFA CHAMPIONS LEAGUE  " tvg-logo="https://i.imgur.com/2jYyFR2.jpeg",⭐ DIGI SPORT 1
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleCoreMedia/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://canale-tv.com/
+### https://sw.run/CAMPKTR-DGS-1
+https://dokagents.site/live/digisport1/mono.m3u8
+
+
+#EXTINF:-1 tvg-id="digisport 2" group-title="BOLA | UEFA CHAMPIONS LEAGUE  " tvg-logo="https://i.imgur.com/2jYyFR2.jpeg",⭐ DIGI SPORT 2
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleCoreMedia/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://canale-tv.com/
+### https://sw.run/CAMPKTR-DGS-2
+https://dokagents.site/live/digisport2/mono.m3u8
+
+
+#EXTINF:-1 tvg-id="digisport 3" group-title="BOLA | UEFA CHAMPIONS LEAGUE  " tvg-logo="https://i.imgur.com/2jYyFR2.jpeg",⭐ DIGI SPORT 3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://pulse1.sanseny001.shop/000/
+https://pulse1.sanseny001.shop/kuk3/usergendxt1v7slq2rnd.m3u8
+
+### https://cdn.aceimg.com/tAAiNe1pP.mp4
+
+
+#EXTINF:-1 tvg-id="digisport 4" group-title="BOLA | UEFA CHAMPIONS LEAGUE  " tvg-logo="https://i.imgur.com/2jYyFR2.jpeg",⭐ DIGI SPORT 4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://pulse1.sanseny001.shop/000/
+https://pulse1.sanseny001.shop/kuk4/usergendk9g3ks42t3n.m3u8
+
+#EXTINF:-1 group-title="BOLA | UEFA CHAMPIONS LEAGUE  " tvg-logo="https://i.imgur.com/2jYyFR2.jpeg",⭐TUDN SPORT
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=763ce1ebcaf23502c8cf357c6ef423e1:0c5e6c0820a1ea28753721db00272411
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/o2vy4aahsh/out/v1/e293c932745a44dcaf897573dfc53532/cenc.mpd
+
 
 
 
