@@ -13621,16 +13621,17 @@ VOD LOKAL-VOD LOKAL-VOD LOKAL-VOD LOKAL-VOD LOKAL-VOD LOKAL-VOD LOKAL-VOD LOKAL-
 
 #EXTINF:-1 tvg-logo="https://cdn.langit7.id/foto/1200/langit7/berita/2026/05/28/1/58369/sinopsis-children-of-heaven-indonesia-angkat-kisah-haru-tentang-keluarga-dan-pengorbanan-qjk.jpg" group-title="VOD LOKAL", CILDREN OF HEAVEN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDchildrenOfHeaven.m3u8
+https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDchildrenOfHeaven1.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://www.heavenofhorror.com/wp-content/uploads/2026/11/Never-Surrender-Review-Netflix-Movie.jpg" group-title="VOD LOKAL", NEVER SURRENDER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDneverSurrender.m3u8
+https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDneverSurrender01.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/2ZSsI4JTHVw/maxresdefault.jpg" group-title="VOD LOKAL", PETAKA GUNUNG WELIRANG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDpetakaGunungWelirang.m3u8
+https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDpetakaGunungWelirang1.m3u8
+
 
 
 #EXTINF:-1 tvg-logo="https://indopop.id/storage/gambar/Film%20Tumbal%20Darah%20101020251.png" group-title="VOD LOKAL", TUMBAL DARAH
@@ -13640,11 +13641,6 @@ https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/kY2XUULjXPo/maxresdefault.jpg" group-title="VOD LOKAL", CERITA LILA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VceritaLila.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/J9cT-k1JpvI/maxresdefault.jpg" group-title="VOD LOKAL", KUYANK
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://s12-t.97bf1.com/hls/2DEJ9uBzLsojxEduXAe5k7uoeAk4BVU5/index_1920x1080.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/r1vFLhQ-bNY/maxresdefault.jpg" group-title="VOD LOKAL", KHADAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
@@ -13656,7 +13652,7 @@ https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B
 
 #EXTINF:-1 tvg-logo="https://malang.disway.id/upload/ad59c8f11d5eb0a8d1bfef3b51901906.jpeg" group-title="VOD LOKAL", SEKAWAN LIMO 2 - GUNUNG KLAWIH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDsekawanLimo2.m3u8
+https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDsekawanLimo2A.m3u8
 
 
 
@@ -13693,7 +13689,7 @@ https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B
 ===VOD INDO
 #EXTINF:-1 tvg-logo="https://portalbmi.id/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-08-at-03.35.23-1024x576.jpeg" group-title="VOD LOKAL", WARKOP DKI - VIRALIN DOOONG..!!!
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDwarkopDKI-ViRaLinDong.m3u8
+https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDwarkopDKI-ViRaLinDong1.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/88T3wbfb0pM/maxresdefault.jpg" group-title="VOD LOKAL", JANGAN BUANG IBU
@@ -13720,7 +13716,8 @@ https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B
 
 #EXTINF:-1 tvg-logo="https://assets.pikiran-rakyat.com/crop/0x0:0x0/720x0/webp/photo/2025/11/27/4293085490.jpg" group-title="VOD LOKAL", AGAK LAEN - MENYALA PANTIKU
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDagakLaen-MenyalaPantiku.m3u8
+https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDagakLaen-MenyalaPantiku1.m3u8
+
 
 
 #EXTINF:-1 tvg-logo="https://www.vidio.com/blog/wp-content/uploads/sites/2/2026/08/Ikatan-Darah-Alternative-KV-Apple-Artwork-16_9-Cover-Art.jpg-1024x576.jpg" group-title="VOD LOKAL", IKATAN DARAH
@@ -13847,16 +13844,6 @@ https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 #### https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDkangSolah-NenekGayung01.m3u8
 
-
-
-
-#EXTINF:-1 tvg-logo="https://media.suara.com/pictures/653x366/2025/10/22/52437-film-kuncen.jpg" group-title="VOD LOKAL", KUNCEN
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDkun-Cen01.m3u8
-
-
-
-
 #EXTINF:-1 tvg-logo="https://assets.pikiran-rakyat.com/crop/0x0:0x0/720x0/webp/photo/2026/03/26/3231857517.jpg" group-title="VOD LOKAL", PESUGIHAN SATE GAGAK
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDpesugihan-SateGagak01.m3u8
@@ -13864,14 +13851,6 @@ https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B
 #EXTINF:-1 tvg-logo="https://mariviu.com/wp-content/uploads/2026/01/poster-film-Esok-Tanpa-Ibu.jpg" group-title="VOD LOKAL", ESOK TANPA IBU
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDesok-TanpaIbu.m3u8
-
-
-
-#EXTINF:-1 tvg-logo="https://cdn-jpr.jawapos.com/images/14/2026/04/12/poster-film-crocodile-tears-tayang-mei-2026-antara-6qeus.webp" group-title="VOD LOKAL", AIR MATA BUAYA (CROCODILE TEARS)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDairMata-Buaya.m3u8
-
-
 
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/R6kOBpCkJU4/hq720.jpg" group-title="VOD LOKAL", SAMPAI NANTI HANNA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
@@ -13967,9 +13946,7 @@ https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDmertuaNgeri-Kali.m3u8
 
-#EXTINF:-1 tvg-logo="https://www.inibalikpapan.com/wp-content/uploads/2025/10/54899-film-air-mata-mualaf-instagram.webp" group-title="VOD LOKAL", AIR MATA MUALAF
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDairMata-Mualaf.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://cdn.teater.co/imgs/review-sampai-titik-terakhirmu-2025_890_490.webp" group-title="VOD LOKAL", SAMPAI TITIK TERAKHIRMU
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
@@ -13991,10 +13968,6 @@ https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDsemusimSetelah-Kemarau.m3u8
 
-#EXTINF:-1 tvg-logo="https://gayatekno.id/wp-content/uploads/2024/06/images-4-1.jpeg" group-title="VOD LOKAL", SEKAWAN LIMO
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://itu.linkzhe.eu.org/api/rebahin/play2.m3u8?id=112281
-
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/48b12d297087ee9d94504ac7007f042d9b5b0654b1e3913ac5cfe73ff42cc221.png" group-title="VOD LOKAL", YOWIS BEN 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDyowis-Ben2.m3u8
@@ -14008,7 +13981,7 @@ VOD | VOD | VOD
 
 #EXTINF:-1 tvg-logo="https://akm-img-a-in.tosshub.com/indiatoday/images/story/202610/vijay-devarakonda-161938936-16x9_0.jpeg" group-title="VOD TRIAL", RANABAALI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/Ranabaali.m3u8
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/Ranabaali1.m3u8
 
 
 
