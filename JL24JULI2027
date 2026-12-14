@@ -13265,6 +13265,16 @@ VOD LOKAL-VOD LOKAL-VOD LOKAL-VOD LOKAL-VOD LOKAL-VOD LOKAL-VOD LOKAL-VOD LOKAL-
 
 #EXTINF:-1 group-logo="https://i.imgur.com/bcnnHvI.jpeg",VOD LOKAL
 
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/jh9KJMMJ9ak/maxresdefault.jpg" group-title="▶VOD LOKAL◀", CEK KHODAM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDcek-Khodam.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/kw0dQT49FqY/maxresdefault.jpg" group-title="VOD LOKAL", SIHIR TANAH KUBUR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDsihirTanahKubur.m3u8
+
+
 #EXTINF:-1 tvg-logo="https://cdn.langit7.id/foto/1200/langit7/berita/2026/05/28/1/58369/sinopsis-children-of-heaven-indonesia-angkat-kisah-haru-tentang-keluarga-dan-pengorbanan-qjk.jpg" group-title="VOD LOKAL", CILDREN OF HEAVEN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDchildrenOfHeaven1.m3u8
@@ -13624,6 +13634,16 @@ VOD | VOD | VOD
 ======================================================================
 
 #EXTINF:-1 group-logo="https://imgur.com/a/sCLBcZw",VOD TRIAL
+
+#EXTINF:-1 tvg-logo="https://pic2.iqiyipic.com/image/20261117/73/1f/v_216358518_m_601_en_1080_608.jpg" group-title="VOD TRIAL", WARRIOR GOD OF EXORCISM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/WarriorGodOfExorcism.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://assets-in.bmscdn.com/discovery-catalog/events/et00459370-pvpgcgkmqu-landscape.jpg" group-title="VOD TRIAL", MAARNAMI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/Maarnami.m3u8
 
 #EXTINF:-1 tvg-logo="https://akm-img-a-in.tosshub.com/indiatoday/images/story/202610/vijay-devarakonda-161938936-16x9_0.jpeg" group-title="VOD TRIAL", RANABAALI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
