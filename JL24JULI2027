@@ -9400,11 +9400,11 @@ https://live2.jorvakstreamcache.com/live/channel21.m3u8
 # =====================================================
 #EXTINF:-1 group-logo="https://i.imgur.com/pyEAVQW.jpeg",EVENT | ACL LEAGUE TWO
 
-#EXTINF:-1 tvg-name="SINDO NEWS" tvg-logo="https://i.imgur.com/pyEAVQW.jpeg" tvg-id="MNCNews.id" group-title="EVENT | ACL LEAGUE TWO" event-duration="4",📌 BORNEO FC VS RATCHABURI
+#EXTINF:-1 tvg-name="SINDO NEWS" tvg-logo="https://i.imgur.com/pyEAVQW.jpeg" tvg-id="MNCNews.id" group-title="EVENT | ACL LEAGUE TWO" event-duration="4",📌PERSIB BANDUNG VS JOHOR DARUL TA'ZIM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.youtube.com/
 #EXTVLCOPT:http-origin=https://www.youtube.com
-https://www.youtube.com/watch?v=UCXspjtqJXY
+https://www.youtube.com/watch?v=0Om68IzyLVo
 
 #EXTINF:-1 tvg-name="SINDO NEWS" tvg-logo="https://i.imgur.com/pyEAVQW.jpeg" tvg-id="MNCNews.id" group-title="EVENT | ACL LEAGUE TWO" event-duration="4",📌 MANILA DIGGER VS BURIRAM UNITED
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
@@ -13161,36 +13161,99 @@ https://get.perfecttv.net/mutv.mpd
 ============================
 #EXTINF:-1 group-logo="https://i.imgur.com/lcD6xye.jpeg",EVENT | SHOPEE CUP 2026
 
-#EXTINF:-1 tvg-name="SINDO NEWS" tvg-logo="https://i.imgur.com/lcD6xye.jpeg" tvg-id="MNCNews.id" group-title="EVENT | SHOPEE CUP 2026" event-duration="4",📌PERSIB BANDUNG VS MELBOURNE VICTORY
+#EXTINF:-1 tvg-name="SINDO NEWS" tvg-logo="https://i.imgur.com/lcD6xye.jpeg" tvg-id="MNCNews.id" group-title="EVENT | SHOPEE CUP 2026" event-duration="4",📌PERSIB BANDUNG VS JOHOR DARUL TA'ZIM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.youtube.com/
 #EXTVLCOPT:http-origin=https://www.youtube.com
-https://www.youtube.com/watch?v=UYFVWSaC480
+https://www.youtube.com/watch?v=0Om68IzyLVo
 
+#EXTINF:-1 tvg-name="SINDO NEWS" tvg-logo="https://i.imgur.com/lcD6xye.jpeg" tvg-id="MNCNews.id" group-title="EVENT | SHOPEE CUP 2026" event-duration="4",📌SHAN UNITED VS PORT FC
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.youtube.com/
+#EXTVLCOPT:http-origin=https://www.youtube.com
+https://www.youtube.com/watch?v=kGsX_f9aNPE
 
+#EXTM3U
 
-#EXTINF:-1 xui-id="5" tvg-id="" tvg-name="RCTI" tvg-logo="https://i.imgur.com/lcD6xye.jpeg" group-title="EVENT | SHOPEE CUP 2026",🦌RCTI (PIV)
+#EXTINF:-1 group-title="EVENT | SHOPEE CUP 2026" tvg-logo="https://i.imgur.com/lcD6xye.jpeg",╰┈➤1️⃣ RCTI (⚡MG24)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; SM-G9980) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/Lama/drm.php?id=1
+#https://d2xz2v5wuvgur6.cloudfront.net/out/v1/997ce8767b604fae9fce05379b3b8b3a/index.mpd
+http://tv.canal86.my.id/rplus2/rcti.m3u8
+
+EXTINF:-1 tvg-logo="https://i.imgur.com/lcD6xye.jpeg" group-title="EVENT | SHOPEE CUP 2026",╰┈➤2️⃣ RCTI (⚡MG24)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
+https://proxy-b.rctiplus.id/live/web/rcti/rcti-sdi.m3u8?auth_key=1792279046-e28c251ed21c5488f2b44681ac66ceee-0-adcdba8022692cfe4253c38064c860b9
+
+#EXTINF:-1 tvg-id="MNCTV.id" tvg-name="MNCTV" tvg-logo="https://i.imgur.com/lcD6xye.jpeg" group-title="EVENT | SHOPEE CUP 2026",╰┈➤1️⃣ MNC TV (⚡MG24)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=http://liveloveyou.my.id/gvision/widevine.php?id=2
+https://d2xz2v5wuvgur6.cloudfront.net/out/v1/d6b026ad50f14b7f9af5ddd5450007d4/index.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+
+#EXTINF:-1 group-title="EVENT | SHOPEE CUP 2026" tvg-logo="https://i.imgur.com/lcD6xye.jpeg",╰┈➤2️⃣ MNC TV (⚡MG24)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/Lama/drm.php?id=2
+#https://d2xz2v5wuvgur6.cloudfront.net/out/v1/d6b026ad50f14b7f9af5ddd5450007d4/index.mpd
+http://tv.canal86.my.id/rplus2/mnctv.m3u8
+
+#EXTINF:-1 tvg-id="iNews.id" tvg-logo="https://i.imgur.com/lcD6xye.jpeg" group-title="EVENT | SHOPEE CUP 2026",╰┈➤1️⃣ iNews (⚡MG24)
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://r-plus.sedotcw3.workers.dev/index.m3u8?id=inews
+
+#EXTINF:-1 tvg-id=TV | SPORTS STARHUBGOkita" tvg-logo="https://i.imgur.com/lcD6xye.jpeg" group-title="EVENT | SHOPEE CUP 2026",╰┈➤2️⃣ iNews (⚡MG24)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; SM-G9980) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://rctiplus123.mikrofast.my.id/rctiplus/rcti/redirect.m3u8
+http://qtv.my.id/vision/index.m3u8?id=4
 
-#EXTINF:-1 xui-id="6" tvg-id="" tvg-name="MNC TV" tvg-logo="https://i.imgur.com/lcD6xye.jpeg" group-title="EVENT | SHOPEE CUP 2026",🦌MNC TV (PIV)
-http://spmid.pw:80/play/4O84I8UczkDgudZ5CjpTRrhJF9VPC4X61h7pgJ37q6g
+#EXTINF:-1 tvg-id="INews.id" tvg-country="ID" tvg-language="Indonesian" tvg-logo="https://i.imgur.com/lcD6xye.jpeg" group-title="EVENT | SHOPEE CUP 2026",╰┈➤3️⃣ iNews (⚡MG24)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/
+https://dsgtq5sngxkde.cloudfront.net/inews/index.m3u8
 
-#EXTINF:-1 xui-id="7" tvg-id="" tvg-name="GTV" tvg-logo="https://i.imgur.com/lcD6xye.jpeg" group-title="EVENT | SHOPEE CUP 2026",🦌GTV (PIV)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; SM-G9980) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+EXTINF:-1 tvg-id="INews.id" tvg-country="ID" tvg-language="Indonesian" tvg-logo="https://i.imgur.com/lcD6xye.jpeg" group-title="EVENT | SHOPEE CUP 2026",╰┈➤4️⃣ iNews (⚡MG24)
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://rctiplus123.mikrofast.my.id/rctiplus/gtv/redirect.m3u8
+https://beetv.my.id/xstreamx/rctiplus.m3u8?ch=inews
 
-#EXTINF:-1 xui-id="8" tvg-id="" tvg-name="iNEWS" tvg-logo="https://i.imgur.com/lcD6xye.jpeg" group-title="EVENT | SHOPEE CUP 2026",🦌iNEWS (PIV)
-#EXTVLCOPT:http-user-agent=android-R+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/lcD6xye.jpeg" group-title="EVENT | SHOPEE CUP 2026",╰┈➤1️⃣ GTV (⚡MG24)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=http://liveloveyou.my.id/gvision/widevine.php?id=3
+https://d2tjypxxy769fn.cloudfront.net/out/v1/b8b9b1d5f80f45649b4a3619291551ab/index.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+
+#EXTINF:-1 tvg-id="GTV.id" tvg-logo="https://i.imgur.com/lcD6xye.jpeg" group-title="EVENT | SHOPEE CUP 2026",╰┈➤2️⃣ GTV (⚡MG24)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; SM-G9980) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://rctiplus123.mikrofast.my.id/rctiplus/inews/redirect.m3u8
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/Lama/drm.php?id=3
+#https://d2tjypxxy769fn.cloudfront.net/out/v1/b8b9b1d5f80f45649b4a3619291551ab/index.mpd
+http://tv.canal86.my.id/rplus2/gtv.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/lcD6xye.jpeg" group-title="EVENT | SHOPEE CUP 2026",╰┈➤3️⃣ GTV (⚡MG24)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/
+https://dsgtq5sngxkde.cloudfront.net/gtv/index.m3u8
+
+EXTINF:-1 tvg-logo="https://i.imgur.com/lcD6xye.jpeg" group-title="EVENT | SHOPEE CUP 2026",╰┈➤4️⃣ GTV (⚡MG24)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/
+https://dsgtq5sngxkde.cloudfront.net/gtvworld/index.m3u8
+
+
+
 
 
 
