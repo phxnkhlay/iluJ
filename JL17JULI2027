@@ -8632,16 +8632,16 @@ UPDATE 12/9/2025
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0
 https://rtvstream.rtv.co.id:4555/hls/rtv.m3u8
 
-#EXTINF:0 tvg-id="" tvg-name="" tvg-logo="https://raw.githubusercontent.com/Iqbalbala/CHANNEL/refs/heads/main/rtv.png" group-title="ANAK;NASIONAL",╰┈➤2️⃣ RTV (⚡MG24)(SUB INDO)
+#EXTINF:0 tvg-id="" tvg-name="" tvg-logo="https://i.imgur.com/rzdTiDx.jpeg" group-title="ANAK;NASIONAL",╰┈➤2️⃣ RTV (⚡MG24)(SUB INDO)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/117.0
 https://op-flashcon-digdayahd-1.dens.tv/h/h10/01.m3u8
 
-#EXTINF:-1 tvg-id="11" tvg-logo="https://www.visionplus.id/images/repository/832/513832-LOGO-m.png" group-title="ANAK;NASIONAL",╰┈➤3️⃣ RTV (⚡MG24)(SUB INDO)
+#EXTINF:-1 tvg-id="11" tvg-logo="https://i.imgur.com/rzdTiDx.jpeg" group-title="ANAK;NASIONAL",╰┈➤3️⃣ RTV (⚡MG24)(SUB INDO)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 https://dsgtq5sngxkde.cloudfront.net/rtv/index.m3u8
 
-#EXTINF:-1 xui-id="14" tvg-id="" tvg-name="RTV" tvg-logo="http://spmid.pw:80/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG__5KekXvtVqsPZknC4JAgkt.png" group-title="ANAK;NASIONAL",╰┈➤4️⃣ RTV (⚡MG24)(SUB INDO)
+#EXTINF:-1 xui-id="14" tvg-id="" tvg-name="RTV" tvg-logo="https://i.imgur.com/rzdTiDx.jpeg" group-title="ANAK;NASIONAL",╰┈➤4️⃣ RTV (⚡MG24)(SUB INDO)
 #EXTVLCOPT:http-origin=https://www.dens.tv
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:102.0) Gecko/20100101 Firefox/102.0/v2206
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https://www.dens.tv/&Origin=https://www.dens.tv/&User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:102.0) Gecko/20100101 Firefox/102.0/v2206
