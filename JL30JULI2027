@@ -10293,6 +10293,22 @@ https://bintangstreaming.my.id/connect/index.m3u8?channel=bri2&type=m3u8
 #https://bintangstreaming.my.id/connect/index.m3u8?channel=live4&type=m3u8
 https://bintangstreaming.my.id/connect/index.m3u8?channel=bri1&type=m3u8
 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/oM2YSxv.jpeg" group-title="BOLA | BRI LIGA 1",🛑LIVE 🎥3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://khano.nng.cloudns.us/live/m3u8/id/575eeb9f08dc8db.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/oM2YSxv.jpeg" group-title="BOLA | BRI LIGA 1",🛑LIVE 🎥4
+#EXT-X-VERSION:3
+#EXT-X-TARGETDURATION:2
+#EXT-X-MEDIA-SEQUENCE:1
+#EXTVLCOPT:network-caching=300
+#EXTVLCOPT:http-reconnect=true
+http://line.4k-beast.top/ehZZtoP2AZdmcJJ/llCtpHFoxt/1505849
+http://ktpremium.world:2095/QPP44780988/1710/73617
+http://013tv.com:8080/F12744/346751ce/162138
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnsM5HwvOUP-b6zZddY2tfdY
+
+
 
 #EXTINF:-1 tvg-id="kltra_62b82316-ee93-4897-a582-b2491f690b3f_s1" tvg-name="🔴 [S1] Persita vs Persebaya Surabaya" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/KS6m2kDLyw-alBwraSvPZA_96x96.png" group-title="BOLA | BRI LIGA 1",🔴 [S1] Persita vs Persebaya Surabaya
 #EXTVLCOPT:http-referrer=https://player.online909.com/
