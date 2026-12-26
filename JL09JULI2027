@@ -3881,6 +3881,9 @@ https://cdn1.wewatch.asia/b3A9WTJsa1BUazNNVFJHUXpsRE1qWTBNRFEzTkRBNU9URkRORUl3TV
 #EXTINF:-1 tvg-logo="https://warningfm.github.io/v3/img/7G9jZCQ.png?v=1.0.0.1" group-title="PENGETAHUAN" group-logo=https://warningfm.github.io/v3/img/h2a2AIf.png" tvg-id="mjh-sky-hgtv" tvg-name="HGTV",╰┈➤HGTV US HD (🍬SUBJECT TES)
 https://i.mjh.nz/.r/sky-hgtv.m3u8
 
+#EXTINF:-1 group-title="PENGETAHUAN" tvg-logo="http://s3.i3ns.net/portal/picon/2023-05/cbfaa9907820b6dbfc30fe48ae8bf3b8.png" ,╰┈➤HGTV (⚡MG24)(INDO)
+http://xtvplayer.top:8080/Salmanl455/4356810/350959
+
 #EXTINF:0 tvg-id="" tvg-name="" tvg-logo="" group-title="PENGETAHUAN",╰┈➤Animal Planet US (🍬SUBJECT TES)
 #EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -4178,6 +4181,22 @@ https://raw.githubusercontent.com/B-inal-123/arabasta-s/main/HbosignatureID.m3u8
 
 #EXTINF:0 tvg-logo="https://i.imgur.com/nMGp9FR.jpeg" group-title="HBO;FILM",👩‍🚀 Cinemax ID (AST)
 https://raw.githubusercontent.com/B-inal-123/arabasta-s/main/HbocinemaxID.m3u8
+
+===DES
+#EXTINF:-1 group-title="HBO;FILM" tvg-logo="https://i.imgur.com/dhbuIcw.jpeg",🎄 HBO (DES)
+http://xtvplayer.top:8080/Salmanl455/4356810/350955
+
+#EXTINF:-1 group-title="HBO;FILM" tvg-logo="https://i.imgur.com/kkMv5vL.jpeg",🎄 HBO Family (DES)
+http://xtvplayer.top:8080/Salmanl455/4356810/350956
+
+#EXTINF:-1 group-title="HBO;FILM" tvg-logo="https://i.imgur.com/SL2eG04.jpeg",🎄 HBO Hits (DES)
+http://xtvplayer.top:8080/Salmanl455/4356810/350957
+
+#EXTINF:-1 group-title="HBO;FILM" tvg-logo="https://i.imgur.com/X4vptVQ.jpeg",🎄 HBO Signature (DES)
+http://xtvplayer.top:8080/Salmanl455/4356810/350958
+
+#EXTINF:-1 group-title="HBO;FILM" tvg-logo="https://i.imgur.com/nMGp9FR.jpeg",🎄 Cinemax (DES)
+http://xtvplayer.top:8080/Salmanl455/4356810/350922
 
 HBO
 #EXTINF:-1 tvg-id="" tvg-name="IDS: HBO" tvg-logo="https://i.imgur.com/P02lpW5.jpeg" group-title="HBO;FILM",🥤 HBO (🦇🦇)
