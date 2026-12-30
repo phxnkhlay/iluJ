@@ -13422,10 +13422,13 @@ VOD LOKAL-VOD LOKAL-VOD LOKAL-VOD LOKAL-VOD LOKAL-VOD LOKAL-VOD LOKAL-VOD LOKAL-
 
 #EXTINF:-1 group-logo="https://i.imgur.com/bcnnHvI.jpeg",VOD LOKAL
 
-#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/jh9KJMMJ9ak/maxresdefault.jpg" group-title="▶VOD LOKAL◀", CEK KHODAM
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/9lK3S_yoWDw/maxresdefault.jpg" group-title="VOD LOKAL",🔥PERUMAHAN LADDALAND (HORROR)🔥
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDcek-Khodam.m3u8
+https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDperumahanLaddaland.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/jztyS4Y4uNM/maxresdefault.jpg" group-title="VOD LOKAL",🔥HARUSNYA HORROR🔥
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDharusnyaHorror.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/kw0dQT49FqY/maxresdefault.jpg" group-title="VOD LOKAL", SIHIR TANAH KUBUR
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
@@ -13791,6 +13794,10 @@ VOD | VOD | VOD
 ======================================================================
 
 #EXTINF:-1 group-logo="https://imgur.com/a/sCLBcZw",VOD TRIAL
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/9HmriOGtby4/maxresdefault.jpg" group-title="VOD TRIAL",🔥RAMAYANA - RISE OF A LAGEND🔥
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/RamayanaRiseOfA-Legend.m3u8
 
 #EXTINF:-1 tvg-logo="https://pic2.iqiyipic.com/image/20261117/73/1f/v_216358518_m_601_en_1080_608.jpg" group-title="VOD TRIAL", WARRIOR GOD OF EXORCISM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
