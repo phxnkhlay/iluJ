@@ -3851,7 +3851,13 @@ https://filexott.uk:8443/live/ahsan627/62627288292/302289.ts
 http://fikoltv.ottc.pro:80/IIML8BORNU/2T48AVSPDU/1179170
 
 
-
+===========
+#EXTINF:-1 tvg-id="60" group-title="KIDS" tvg-name="Nick Jr" tvg-logo="https://i.ibb.co.com/ynfqwNzR/NJ.png",╰┈➤Nick Jr (ENG) (DUAL AUDIO)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://adem1.serv00.net/vision/adem_vision2.php?id=60&type=license
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/webclient/live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; SM-G9980) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+https://dsgtq5sngxkde.cloudfront.net/nickjr/index.m3u8
 
 ================
 #EXTINF:-1 tvg-id="Nickelodeon" tvg-name="Nickelodeon" group-title="ANAK" tvg-logo="https://i.imgur.com/5GYwymQ.jpeg",╰┈➤Nickelodeon HD Thailand (🍬SUBJECT TES)(DUAL AUDIO)
@@ -8243,47 +8249,23 @@ https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8
 https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8
 
 ====VS
-#EXTINF:-1 tvg-id="TransTV.id@SD" group-title="NASIONAL" tvg-logo="https://i.imgur.com/ZiEnl6a.jpeg",╰┈➤1️TRANS TV (⚡MG24)
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/Lama/drm.php?id=6
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; SM-G9980) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
-#https://d2xz2v5wuvgur6.cloudfront.net/out/v1/7a69cfc9e135493f87ac4efd63000429/index.mpd
-https://d2fju9wjtramfs.cloudfront.net/live/str0/transtv/dash/transtv.mpd
-
-#EXTINF:-1 tvg-id="TransTV.id@SD" group-title="NASIONAL" tvg-logo="https://i.imgur.com/ZiEnl6a.jpeg",╰┈➤2️⃣TRANS TV (⚡MG24) 
+#EXTINF:-1 tvg-id="TransTV.id@SD" group-title="NASIONAL" tvg-logo="https://i.imgur.com/ZiEnl6a.jpeg",╰┈➤1️TRANS TV (⚡MG24) 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_uakgnhip
-https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_uakgnhip
+https://bintangstreaming.my.id/1maxstream1/stream1.php/.mpd?id=0_uakgnhip
 
 #EXTINF:-1 tvg-id="Trans7.id@SD" group-title="NASIONAL" tvg-logo="https://i.imgur.com/KHkGHFc.jpeg",╰┈➤1️TRANS 7 (⚡MG24)
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/Lama/drm.php?id=7
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; SM-G9980) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
-#https://d2tjypxxy769fn.cloudfront.net/out/v1/0fd7b7d368bc44bc9b4dece20acc3e33/index.mpd
-https://d2fju9wjtramfs.cloudfront.net/live/str0/trans7/dash/trans7.mpd
-
-#EXTINF:-1 tvg-id="Trans7.id@SD" group-title="NASIONAL" tvg-logo="https://i.imgur.com/KHkGHFc.jpeg",╰┈➤2️⃣TRANS 7 (⚡MG24)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_a7dno7wk
-https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_a7dno7wk
+https://bintangstreaming.my.id/1maxstream1/stream1php/.mpd?id=0_a7dno7wk
+
+
 
 =================== TRANS DTK (MASIH TES)
 
-#EXTINF:-1 tvg-id="Trans TV" tvg-name="Trans TV - Server 3" group-title="NASIONAL" tvg-logo="https://i.imgur.com/ZiEnl6a.jpeg",🆕TransTV DTK v2(🌓MG16)
-#EXTVLCOPT:http-referer=https://www.cnbcindonesia.com/
-#EXTVLCOPT:http-origin=https://20.detik.com
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
-https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Trans 7" tvg-name="Trans 7 - Server 3" group-title="NASIONAL" tvg-logo="https://i.imgur.com/KHkGHFc.jpeg",🆕Trans7  DTK v2(🌓MG16)
-#EXTVLCOPT:http-referer=https://www.cnbcindonesia.com/
-#EXTVLCOPT:http-origin=https://20.detik.com
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
-https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8
 
 
 
@@ -8300,18 +8282,23 @@ https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8
 
 ===EDT
 
-#EXTINF:-1 tvg-logo="ttps://i.imgur.com/brh5EU7.jpeg" group-title="NASIONAL",0️⃣SCTV 
+#EXTINF:-1 tvg-logo="ttps://i.imgur.com/brh5EU7.jpeg" group-title="NASIONAL",╰┈➤0️⃣ SCTV HD (⚡MG24)   
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://op-group1-densxvisionhd-1.dens.tv/h/h0217/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="ttps://i.imgur.com/brh5EU7.jpeg" group-title="NASIONAL",1️⃣SCTV 
 #EXTVLCOPT:http-user-agent=VidioPlayer/7.27.12
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 https://vidsemar.pages.dev/terraluna3/204.mpd
 
-#EXTINF:-1 tvg-logo="ttps://i.imgur.com/brh5EU7.jpeg" group-title="NASIONAL",1️⃣SCTV 
+#EXTINF:-1 tvg-logo="ttps://i.imgur.com/brh5EU7.jpeg" group-title="NASIONAL",2️⃣SCTV 
 #EXTVLCOPT:http-user-agent=VidioPlayer/6.31.6
 #EXTVLCOPT:http-referrer=http://www.vidio.com/
 https://nextgenz.my.id/event/pidio/play.mpd?id=204&type=dash
 
-#EXTINF:-1 tvg-logo="ttps://i.imgur.com/brh5EU7.jpeg" group-title="NASIONAL",2️⃣SCTV (*)
+#EXTINF:-1 tvg-logo="ttps://i.imgur.com/brh5EU7.jpeg" group-title="NASIONAL",3️⃣SCTV (*)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
 #EXTVLCOPT:http-user-agent=VidioPlayer/6.41.11
 https://aspaltvpasti.top/Drmvidbos/Akun121/bosstv.m3u8?id=204
@@ -8328,23 +8315,30 @@ INEWS COVER https://i.imgur.com/NTYY97h.jpeg
 
 --------------EDIT INI-----------
 
-#EXTINF:-1 tvg-id="ANTV.id" tvg-logo="https://i.imgur.com/tdlUrDv.jpeg" group-title="NASIONAL" tvg-id="ANTV",0️⃣ ANTV
+#EXTINF:-1 tvg-id="ANTV.id" tvg-logo="https://i.imgur.com/tdlUrDv.jpeg" group-title="NASIONAL" tvg-id="ANTV",╰┈➤0️⃣ ANTV (⚡MG24)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 https://dsgtq5sngxkde.cloudfront.net/antv/index.m3u8
 
+#EXTINF:-1 tvg-id="ANTV.id" tvg-logo="https://i.imgur.com/tdlUrDv.jpeg" group-title="NASIONAL" tvg-id="ANTV",╰┈➤1️⃣ ANTV (⚡MG24)
+#EXTVLCOPT:http-referrer=https://m.vidio.com/
+#EXTVLCOPT:http-origin=https://m.vidio.com
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+https://vidio.dopaminetv.my.id/vidio/782/index.mpd
 
-#EXTINF:-1 tvg-id="10" tvg-logo="https://i.imgur.com/tdlUrDv.jpeg" group-title="NASIONAL",1️⃣ANTV
+
+#EXTINF:-1 tvg-id="10" tvg-logo="https://i.imgur.com/tdlUrDv.jpeg" group-title="NASIONAL",3️⃣ANTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 https://proxy-v.rctiplus.id/live/web/antv/index.m3u8
 
-#EXTINF:-1 xui-id="9" tvg-id="ANTV" tvg-name="ANTV" tvg-logo="https://i.imgur.com/tdlUrDv.jpeg" group-title="NASIONAL",2️⃣ANTV
+#EXTINF:-1 xui-id="9" tvg-id="ANTV" tvg-name="ANTV" tvg-logo="https://i.imgur.com/tdlUrDv.jpeg" group-title="NASIONAL",4️⃣ANTV
 #EXTVLCOPT:http-referrer=https://m.vidio.com/
 #EXTVLCOPT:http-origin=https://m.vidio.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 https://nextgenz.my.id/event/pidio/play.mpd?id=782&type=dash
 
+---
 
 
 
@@ -8692,7 +8686,7 @@ https://dsgtq5sngxkde.cloudfront.net/rtv/index.m3u8
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
 https://op-flashcon-digdayahd-1.dens.tv/h/h10/index.m3u8
 
-#EXTINF:-1 tvg-id="Dreamworks" tvg-name="Dreamworks" tvg-logo="https://i.imgur.com/rzdTiDx.jpeg" group-title="ANAK",╰┈➤Dreamworks (⚡MG24)(ENG)
+#EXTINF:-1 tvg-id="Dreamworks" tvg-name="Dreamworks" tvg-logo="https://i.imgur.com/rzdTiDx.jpeg" group-title="ANAK",╰┈➤Dreamworks (⚡MG24)(ENG)(INDO)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 https://dsgtq5sngxkde.cloudfront.net/dreamworks/index.m3u8
@@ -10637,11 +10631,20 @@ http://38.75.136.137:98/gslb/dsdqpub/sdwshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="Zhejiang.Satellite.TV.hk" tvg-name="Zhejiang TV" tvg-logo="https://i.imgur.com/x17WfiT.jpeg" group-title="DUNIA | CHINA",🆕ZHEJIANG TV (OKOK)
 https://php.946985.filegear-sg.me/mytv265.php?id=ZJTV
 
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a43885f5c495e3ce5b1162ecb5c35c03:e506caf7a71025850e8823c07a1b29dc
-#EXTINF:-1 tvg-id="Hunan.International.sg" tvg-name="Hunan TV"  tvg-logo="" group-title="DUNIA | CHINA",🆕 HUNAN TV  (OKOK)
-https://php.946985.filegear-sg.me/mytv265.php?id=HNTV
+
+
+#EXTINF:-1 group-title="DUNIA | CHINA" tvg-logo="",╰┈➤ HUNAN TV (⚡MG24)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/
+https://dsgtq5sngxkde.cloudfront.net/hunan/index.m3u8
+
+
+
+#EXTINF:-1  group-title="DUNIA | CHINA"  tvg-logo="",╰┈➤ Jiangsu TV (⚡MG24)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/jiangsu/index.m3u8
+
 
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
