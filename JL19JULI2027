@@ -8249,17 +8249,34 @@ https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8
 https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8
 
 ====VS
-#EXTINF:-1 tvg-id="TransTV.id@SD" group-title="NASIONAL" tvg-logo="https://i.imgur.com/ZiEnl6a.jpeg",╰┈➤1️TRANS TV (⚡MG24) 
+#EXTINF:-1 tvg-id="TransTV.id@SD" group-title="NASIONAL" tvg-logo="https://i.imgur.com/ZiEnl6a.jpeg",╰┈➤2️⃣TRANS TV (⚡MG24) 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_uakgnhip
 https://bintangstreaming.my.id/1maxstream1/stream1.php/.mpd?id=0_uakgnhip
+
+
+#EXTINF:-1 tvg-id="TransTV.id@SD" group-title="NASIONAL" tvg-logo="https://i.imgur.com/ZiEnl6a.jpeg",╰┈➤1️TRANS TV (⚡MG24) 
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://vplus.dopaminetv.my.id/license?id=6
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; SM-G9980) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+#https://d2xz2v5wuvgur6.cloudfront.net/out/v1/7a69cfc9e135493f87ac4efd63000429/index.mpd
+https://d2fju9wjtramfs.cloudfront.net/live/str0/transtv/dash/transtv.mpd
 
 #EXTINF:-1 tvg-id="Trans7.id@SD" group-title="NASIONAL" tvg-logo="https://i.imgur.com/KHkGHFc.jpeg",╰┈➤1️TRANS 7 (⚡MG24)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_a7dno7wk
 https://bintangstreaming.my.id/1maxstream1/stream1php/.mpd?id=0_a7dno7wk
+
+#EXTINF:-1 tvg-id="Trans7.id@SD" group-title="NASIONAL" tvg-logo="https://i.imgur.com/KHkGHFc.jpeg",╰┈➤2️⃣TRANS 7 (⚡MG24)
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://vplus.dopaminetv.my.id/license?id=7
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; SM-G9980) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+#https://d2tjypxxy769fn.cloudfront.net/out/v1/0fd7b7d368bc44bc9b4dece20acc3e33/index.mpd
+https://d2fju9wjtramfs.cloudfront.net/live/str0/trans7/dash/trans7.mpd
 
 
 
